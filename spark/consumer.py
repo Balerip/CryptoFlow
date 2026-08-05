@@ -135,9 +135,9 @@ final_df = enriched_df.filter(col("quality_score") >= 50).filter(
     col("is_suspicious_spread") == False
 )
 
-base_stream_1m = final_df.withWatermark("event_time", "1 minutes")
-base_stream_5m = final_df.withWatermark("event_time", "6 minutes")
-base_stream_15m = final_df.withWatermark("event_time", "11 minutes")
+base_stream_1m = final_df.withWatermark("event_time", "2 minutes")
+base_stream_5m = final_df.withWatermark("event_time", "2 minutes")
+base_stream_15m = final_df.withWatermark("event_time", "2 minutes")
 
 
 # =====================================================
